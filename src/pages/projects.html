@@ -1,0 +1,141 @@
+  <main id="conteudo">
+    <section class="phero" data-net>
+      <canvas class="phero__net" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <p class="crumbs"><a href="/" data-en="Home">Início</a> / <span data-en="Projects, Solutions &amp; References">Projetos, soluções e referências</span></p>
+        <h1 class="split" data-en="Real projects, <em>real data</em>.">Projetos reais, <em>dados reais</em>.</h1>
+        <p class="lead" data-en="Every image on this page comes from our own systems: app recordings, 3D scans, satellite series and live dashboards.">Todas as imagens desta página vêm dos nossos sistemas: gravações da app, scans 3D, séries de satélite e dashboards ao vivo.</p>
+      </div>
+    </section>
+
+    <section class="pf" id="pondifarm">
+      <div class="wrap">
+        <div class="pf__head reveal">
+          <img class="pf__icon" src="/assets/pondifarm/icon.png" alt="Ícone da app PondiFarm" width="72" height="72" />
+          <div>
+            <p class="eyebrow eyebrow--light" data-en="Flagship project">Projeto em destaque</p>
+            <h2>PondiFarm<span class="pf__sub" data-en="Contact-free cattle weighing with the iPhone LiDAR">Pesagem de bovinos sem contacto, com o LiDAR do iPhone</span></h2>
+          </div>
+        </div>
+
+        <div class="pf__video reveal">
+          <video id="pfVideo" src="/assets/pondifarm/pondifarm_novidades.mp4" poster="/assets/pondifarm/poster.jpg" muted loop playsinline preload="none" aria-label="Filme da app PondiFarm: do scan LiDAR à web"></video>
+          <button class="pf__play" id="pfPlay" type="button" aria-label="Reproduzir vídeo"><span></span></button>
+          <p class="pf__vcap" data-en="Real footage of the app · iPhone + desktop and mobile web">Imagens reais da app · iPhone + web em computador e telemóvel</p>
+        </div>
+
+        <ol class="pipe reveal" aria-label="Como funciona">
+          <li><span class="pipe__n">01</span><b data-en="LiDAR scan">Scan LiDAR</b><p data-en="The farmer walks around the animal with an iPhone. No scale, no crush.">O produtor contorna o animal com o iPhone. Sem balança, sem manga.</p></li>
+          <li><span class="pipe__n">02</span><b data-en="3D mesh in metres">Malha 3D em metros</b><p data-en="Ground plane, the animal isolated from the scene and its main axes — pure geometry.">Plano do solo, o animal isolado da cena e os seus eixos — geometria pura.</p></li>
+          <li><span class="pipe__n">03</span><b data-en="Body measurements">Medidas corporais</b><p data-en="Length, height, depth and widths extracted from the mesh.">Comprimento, altura, profundidade e larguras extraídos da malha.</p></li>
+          <li><span class="pipe__n">04</span><b data-en="Weight estimate">Estimativa de peso</b><p data-en="Model trained on animals weighed on a scale. Runs offline on the phone, labelled experimental.">Modelo treinado com animais pesados em balança. Corre offline no telemóvel, marcado como experimental.</p></li>
+        </ol>
+
+        <div class="gallery reveal" id="gallery">
+          <figure class="g g--wide"><img src="/assets/pondifarm/frame_19.6.jpg" alt="PondiFarm na web: painel em computador e versão móvel" loading="lazy" /><figcaption data-en="One herd, on the iPhone and on the web">Um rebanho, no iPhone e na web</figcaption></figure>
+          <figure class="g"><img src="/assets/pondifarm/frame_36.7.jpg" alt="Modelo 3D do animal nos modos Foto, Argila e LiDAR" loading="lazy" /><figcaption data-en="Photo, Clay and LiDAR views of each scan">Vistas Foto, Argila e LiDAR de cada scan</figcaption></figure>
+          <figure class="g"><img src="/assets/pondifarm/frame_28.6.jpg" alt="Alertas de stress térmico com dados Copernicus" loading="lazy" /><figcaption data-en="Heat-stress alerts from Copernicus data">Alertas de stress térmico com dados Copernicus</figcaption></figure>
+          <figure class="g"><img src="/assets/pondifarm/frame_12.9.jpg" alt="Scan ao vivo com cobertura do animal" loading="lazy" /><figcaption data-en="Live scan with coverage guide">Scan ao vivo com guia de cobertura</figcaption></figure>
+          <figure class="g g--wide"><img src="/assets/pondifarm/desktop_02_rebanho.jpg" alt="Demo web do PondiFarm: lista do rebanho" loading="lazy" /><figcaption data-en="Web demo · demonstration data">Demo web · dados de demonstração</figcaption></figure>
+        </div>
+
+        <div class="pf__facts reveal">
+          <div><b>iOS</b><span data-en="App in TestFlight beta">App em beta no TestFlight</span></div>
+          <div><b>Web</b><span data-en="Desktop and mobile, same code">Computador e telemóvel, o mesmo código</span></div>
+          <div><b>Azure</b><span data-en="Cloud backend in Europe">Backend na nuvem, na Europa</span></div>
+          <div><b>Offline</b><span data-en="Works in the field, syncs later">Funciona no campo, sincroniza depois</span></div>
+        </div>
+        <div class="pf__cta reveal">
+          <a class="btn btn--accent" href="https://demo.pondifarm.eu" target="_blank" rel="noopener" data-en="Open the web demo ↗">Abrir a demo web ↗</a>
+          <a class="btn btn--ghost" href="/contacts/" data-en="Request a field pilot">Pedir um piloto no terreno</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── OUTROS PROJETOS ───────── -->
+    <section class="sec" id="casos">
+      <div class="wrap">
+        <header class="sec__head reveal">
+          <p class="eyebrow" data-en="More digital twins">Mais digital twins</p>
+          <h2 data-en="The same method,<br/>other <em>sectors</em>.">O mesmo método,<br/>outros <em>setores</em>.</h2>
+        </header>
+
+        <div class="cases">
+          <article class="case reveal" id="resoiltwin">
+            <div class="case__vis case__vis--soil">
+              <canvas id="ndvi" width="640" height="300" role="img" aria-label="Série real de NDVI Sentinel-2, agosto de 2026, com máscara de nuvens"></canvas>
+              <span class="case__legend">NDVI · Sentinel-2 · ago 2026</span>
+            </div>
+            <div class="case__body">
+              <span class="chip chip--blue" data-en="Soil · Earth observation">Solo · Observação da Terra</span>
+              <h3>ReSoilTwin</h3>
+              <p data-en="Digital twin of agricultural soil: field probes and Copernicus satellite data in the same time series, with per-pixel cloud masking. API running on Azure.">Digital twin do solo agrícola: sondas de campo e satélite Copernicus na mesma série temporal, com máscara de nuvens ao pixel. API a correr na Azure.</p>
+              <ul class="ticks">
+                <li data-en="NDVI, NDMI and NDRE from Sentinel-2">NDVI, NDMI e NDRE do Sentinel-2</li>
+                <li data-en="PostgreSQL + PostGIS, idempotent ingestion">PostgreSQL + PostGIS, ingestão idempotente</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="case reveal" id="cureflow">
+            <div class="case__vis case__vis--shot"><img src="/assets/cases/cureflow_dashboard.jpg" alt="Dashboard geral do CureFlow Twin com câmaras, lotes e alertas" loading="lazy" /></div>
+            <div class="case__body">
+              <span class="chip chip--orange" data-en="Flagship solution · Industry 5.0">Solução principal · Indústria 5.0</span>
+              <h3>CureFlow Twin</h3>
+              <p data-en="Modular digital twin for curing, smoking, drying and food traceability. Replaces manual records with IoT sensors, real-time dashboards and batch control — including weight loss during curing.">Digital twin modular para cura, fumagem, secagem e rastreabilidade alimentar. Troca os registos manuais por sensores IoT, dashboards em tempo real e controlo por lote — incluindo a perda de peso durante a cura.</p>
+              <ul class="ticks">
+                <li data-en="Chamber monitoring: real-time T/RH and alerts">Monitorização de câmaras: T/HR em tempo real e alertas</li>
+                <li data-en="Batch digital record with QR codes">Registo digital do lote com códigos QR</li>
+                <li data-en="Smart weighing and quality labels">Pesagem inteligente e rótulos de qualidade</li>
+                <li data-en="SmartCure-DT application submitted to GATE 5.0">Candidatura SmartCure-DT submetida ao GATE 5.0</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="case reveal" id="farmtwin">
+            <div class="case__vis case__vis--shot">
+              <img src="/assets/cases/farmtwin_dashboard.jpg" alt="Dashboard FarmTwin: efetivo, curva de crescimento e ficha do animal" loading="lazy" />
+            </div>
+            <div class="case__body">
+              <span class="chip chip--red" data-en="Livestock · Decision support">Pecuária · Apoio à decisão</span>
+              <h3>FarmTwin Livestock</h3>
+              <p data-en="Two demonstrator dashboards for a Women TechEU application: the herd's operational core and a climate-economic layer with a live heat-wave simulator.">Dois dashboards demonstradores para uma candidatura Women TechEU: o núcleo operacional do efetivo e uma camada climática e económica com simulador de ondas de calor.</p>
+              <ul class="ticks">
+                <li data-en="Thermal stress index (THI, Thom formula)">Índice de stress térmico (THI, fórmula de Thom)</li>
+                <li data-en="Simulated data, clearly labelled">Dados simulados, assinalados como tal</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+              </div>
+    </section>
+
+
+    <!--#include versoes -->
+
+    <section class="sec" id="referencias">
+      <div class="wrap">
+        <header class="sec__head reveal">
+          <p class="eyebrow" data-en="Selected references">Referências selecionadas</p>
+          <h2 data-en="With universities, research centres<br/><em>and European partners</em>.">Com universidades, centros de investigação<br/><em>e parceiros europeus</em>.</h2>
+        </header>
+        <div class="refs">
+          <article class="ref reveal tilt"><div class="ref__logo"><img src="/assets/refs/cureflow_logo.png" alt="CureFlow Twin" loading="lazy" /></div><h3>CureFlow Twin</h3><p data-en="Digital twin solution for the food industry.">Solução de digital twin para a indústria alimentar.</p></article>
+          <article class="ref reveal tilt"><div class="ref__logo"><img src="/assets/refs/sorbonne.png" alt="Sorbonne Université" loading="lazy" /></div><h3>Sorbonne Université <small>(FR)</small></h3><p data-en="HRS4R (HR Strategy for Researchers): process analysis, priorities, action plan and alignment with European Commission requirements.">HRS4R (Estratégia de RH para Investigadores): análise de processos, prioridades, plano de ação e alinhamento com os requisitos da Comissão Europeia.</p></article>
+          <article class="ref reveal tilt"><div class="ref__logo"><img src="/assets/refs/euc_inovacao.png" alt="EUC Inovação Portugal" loading="lazy" /></div><h3>TWIN4CARE</h3><p data-en="Proposal consultancy for digital health, 2025.">Consultoria de candidatura em saúde digital, 2025.</p></article>
+        </div>
+        <div class="cards mt">
+          <article class="card reveal"><h3 data-en="European programmes">Programas europeus</h3><ul class="ticks"><li>EIC Accelerator</li><li>Horizon Europe</li><li>Women TechEU</li><li>TRAILS4SOIL</li></ul></article>
+          <article class="card card--o reveal"><h3 data-en="National programmes &amp; science">Programas nacionais e ciência</h3><ul class="ticks"><li>GATE 5.0</li><li data-en="Science partners: IPCB, ISEP, ICBAS">Parceiros científicos: IPCB, ISEP, ICBAS</li></ul></article>
+          <article class="card card--r reveal"><h3 data-en="Data &amp; cloud">Dados e cloud</h3><ul class="ticks"><li>Copernicus · Sentinel-2</li><li>Microsoft Azure</li><li>IPMA · Open-Meteo</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap cta__in reveal">
+        <h2 data-en="Want a pilot<br/><em>in your operation</em>?">Quer um piloto<br/><em>na sua operação</em>?</h2>
+        <div class="hero__cta mt"><a class="btn btn--accent" href="/contacts/" data-en="Contact us">Contacte-nos</a><a class="btn btn--ghost" href="https://demo.pondifarm.eu" target="_blank" rel="noopener" data-en="Open the web demo ↗">Abrir a demo web ↗</a></div>
+      </div>
+    </section>
+  </main>

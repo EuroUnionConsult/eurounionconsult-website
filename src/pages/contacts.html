@@ -1,0 +1,38 @@
+  <main id="conteudo">
+    <section class="phero" data-net>
+      <canvas class="phero__net" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <p class="crumbs"><a href="/" data-en="Home">Início</a> / <span data-en="Contacts">Contactos</span></p>
+        <h1 class="split" data-en="Tell us about <em>your project</em>.">Fale-nos do <em>seu projeto</em>.</h1>
+        <p class="lead" data-en="An idea, a call you want to apply to, or a pilot in your operation — we reply by email.">Uma ideia, um aviso a que quer concorrer ou um piloto na sua operação — respondemos por email.</p>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap contact">
+        <form class="form reveal" id="form" novalidate>
+          <label><span data-en="Name">Nome</span><input name="nome" required autocomplete="name" /></label>
+          <label><span data-en="Email">Email</span><input name="email" type="email" required autocomplete="email" /></label>
+          <label class="form__full"><span data-en="Topic">Assunto</span>
+            <select class="select" name="area">
+              <option value="Marcar consulta" data-en="Book a consultation">Marcar uma consulta</option>
+              <option value="Ideia de Digital Twin" data-en="Discuss a Digital Twin idea">Discutir uma ideia de Digital Twin</option>
+              <option value="Demo CureFlow Twin" data-en="Ask for a CureFlow Twin demo">Pedir uma demo do CureFlow Twin</option>
+              <option value="Piloto PondiFarm" data-en="PondiFarm field pilot">Piloto PondiFarm no terreno</option>
+              <option value="Candidatura UE" data-en="Request support for an EU proposal">Apoio a uma candidatura europeia</option>
+              <option value="Outro" data-en="Other">Outro</option>
+            </select>
+          </label>
+          <label class="form__full"><span data-en="Your project">O seu projeto</span><textarea name="msg" rows="6" required></textarea></label>
+          <button class="btn btn--blue form__full magnet" type="submit" data-en="Send message">Enviar mensagem</button>
+          <p class="form__note form__full" id="formNote" role="status"></p>
+        </form>
+        <aside class="info reveal">
+          <div><h3>Email</h3><a href="mailto:projects@eurounionconsult.com">projects@eurounionconsult.com</a><p data-en="Projects and partnerships">Projetos e parcerias</p></div>
+          <div><h3 data-en="Phone">Telefone</h3><a href="tel:+351912516571">+351 912 516 571</a></div>
+          <div><h3 data-en="Location">Morada</h3><a href="https://www.google.com/maps/place/R.+Hermano+Neves+18+Piso+3+-+E7,+1600-477+Lisboa/@38.7593162,-9.1721199,17z" target="_blank" rel="noopener">Rua Hermano Neves, 18, Piso 3 – E7<br/>1600-477 Lisboa ↗</a></div>
+          <div><h3 data-en="Demo">Demonstração</h3><a href="https://demo.pondifarm.eu" target="_blank" rel="noopener">demo.pondifarm.eu ↗</a><p data-en="Try PondiFarm in the browser">Experimente o PondiFarm no browser</p></div>
+        </aside>
+      </div>
+    </section>
+  </main>
